@@ -4,5 +4,17 @@
   "sunstone.weave.exclude": [
     "**/artifacts/**",
     "**/data/**"
-  ]
+  ],
+  "files.watcherExclude": {
+    "**/artifacts/**": true,
+    "**/checkpoints/**": true,
+    "**/release/**": true,
+    "**/rust/target/**": true
+  },
+  "search.exclude": {
+    "**/artifacts/**": true,
+    "**/checkpoints/**": true,
+    "**/release/**": true,
+    "**/rust/target/**": true
+  }
 }
